@@ -1,0 +1,47 @@
+{
+  // ─── File Watcher Exclusions (prevent VSCode from watching these) ────────────
+  // This is the #1 fix: stops VSCode from exhausting Linux's inotify watcher limit
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/node_modules/**": true,
+    "**/venv/**": true,
+    "**/.venv/**": true,
+    "**/__pycache__/**": true,
+    "**/.pytest_cache/**": true,
+    "**/*.pyc": true,
+    "**/build/**": true,
+    "**/dist/**": true,
+    "**/.next/**": true,
+    "**/*.db": true,
+    "**/*.db-journal": true
+  },
+
+  // ─── File Explorer Exclusions (hide from sidebar) ────────────────────────────
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/*.pyc": true,
+    "**/.pytest_cache": true,
+    "**/venv": true,
+    "**/.next": true
+  },
+
+  // ─── Search Exclusions ────────────────────────────────────────────────────────
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/venv": true,
+    "**/.venv": true,
+    "**/__pycache__": true,
+    "**/.next": true,
+    "**/dist": true,
+    "**/build": true
+  },
+
+  // ─── Python ───────────────────────────────────────────────────────────────────
+  "python.defaultInterpreterPath": "${workspaceFolder}/venv/bin/python",
+  "python.createEnvironment.trigger": "off",
+
+  // ─── Editor performance ───────────────────────────────────────────────────────
+  "editor.formatOnSave": false,
+  "typescript.disableAutomaticTypeAcquisition": true
+}
